@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV-Juan</title>
+
+<!-- Puxar o CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Titulo da pagina -->
+    <div id="header">
+
+        <div class="cabeçalho">
+            <h1>Portifólio Pesssoal: CV</h1>
+            <h2>Juan Pablo Carvalho Silva</h2>
+        </div>
+
+<!-- Links que muda apenas o conteudo da pagina -->
+        <div class="menu">
+            <a onclick="carregar('inicio')">Início</a>
+            <a onclick="carregar('sobre')">Sobre</a>
+            <a onclick="carregar('formacao')">Formação</a>
+            <a onclick="carregar('portifolio')">Portfólio</a>
+            <a onclick="carregar('contato')">Contato</a>
+        </div>
+    </div>
+
+<!-- A pagina ja abre no conteudo "Inicio" -->
+    <div id="conteudo">
+        <h2><span id="titulo">Inicio</span></h2>
+        <p id="texto">Escolha uma das opções acima</p>
+    </div>
+    
+<!-- DIV do formulario separada -->
+    <div id="contato" style="display: none;">
+
+        <form class="formulario">
+            <h2><span id="top">Contato</span></h2>
+            <label>Nome*:</label>
+            <input type="text" placeholder="obrigatório">
+
+            <label>Email*:</label>
+            <input type="email" placeholder="obrigatório">
+
+            <label>Mensagem*:</label>
+            <textarea placeholder="obrigatório"></textarea>
+
+            <button type="submit">ENVIAR</button>
+        </form>
+    </div>
+
+<!-- JavaScript -->
+    <script>
+
+        //Funcção responsavel por mudar o conteudo da pagina
+        function carregar(pagina){
+
+            let titulo = document.getElementById("titulo");
+            let texto = document.getElementById("texto");
+            let conteudo = document.getElementById("conteudo");
+            let contato = document.getElementById("contato")
+
+            //Oculta o formulario e faz aparecer apenas quando o link é acessado
+            conteudo.style.display = "block";
+            contato.style.display = "none";
+
+            if(pagina == "inicio"){
+                titulo.textContent = "Inicio";
+                texto.textContent = "Escolha uma das opções acima";
+            }
+            if(pagina == "sobre"){
+                titulo.textContent = "Sobre Mim";
+                texto.textContent = "Sou o Juan Pablo, tenho 23 anos no meu tempo livre gosto de desenhar e ler alguns mangás\n\nRU 5194910";
+            }
+            if(pagina == "formacao"){
+                titulo.textContent = "Formação";
+                texto.textContent = "Graduando em Ciência da Computação\nCursando Inglês";
+            }
+            if(pagina == "portifolio"){
+                titulo.textContent = "Portfólio";
+                texto.innerHTML = `Site de uma "Carteria Digitial" para ajudar em questões financeiras
+                <a href="https://torrada99.github.io/Sua-Carteira/" target="_blank">
+                    https://torrada99.github.io/Sua-Carteira/
+                </a>
+                Site que eu aprendi na aula de desenvolmento Web
+                <a href="https://torrada99.github.io/Tecnologica/" target="_blank">
+                    https://torrada99.github.io/Tecnologica/
+                </a>
+                `;
+            }
+            if(pagina == "contato"){
+                conteudo.style.display = "none";
+                contato.style.display = "block";
+            }
+        }
+
+    </script>
+</body>
+</html>

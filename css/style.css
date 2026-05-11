@@ -1,0 +1,123 @@
+/*
+
+*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #C4C4C4;
+}
+
+h1{
+    font-size: 60px;
+}
+
+h2{
+    font-size: 35px;
+    color: black;
+}
+#header{
+    background-color: green;
+    color: lawngreen;
+    text-align: center;
+}
+
+.cabeçalho{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+}
+
+.menu{
+    font-size: 20px;
+    padding: 20px;
+}
+
+.menu a{
+    color: black;
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+.menu a:hover{
+    color: green;
+    background-color: lawngreen;
+    cursor: pointer;
+}
+
+#conteudo{
+    font-family: sans-serif;
+    margin: 0 auto;
+    margin-top: 50px;
+    width: 660px;
+    padding: 50px;
+    background-color: white;
+}
+
+#conteudo a{
+    text-decoration: none;
+}
+
+#titulo{
+    display: inline;
+    color: green;
+}
+
+#texto{
+    margin-top: 20px;
+    font-size: 18px;
+    white-space: pre-line;
+
+}
+#top{
+    display: inline;
+    color: green;
+}
+
+.formulario {
+    font-family: sans-serif;
+    margin: 0 auto;
+    margin-top: 50px;
+    width: 660px;
+    padding: 50px;
+    background-color: white;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: green;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.formulario textarea {
+    height: 100px;
+    resize: none;
+}
+
+.formulario button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    background-color: green;
+    color: lawngreen;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: lawngreen;
+    color: green;
+}
